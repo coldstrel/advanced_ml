@@ -1,3 +1,6 @@
 .vs
 .vscode
 *.csv
+books/
+*.pdf
+*.zip
